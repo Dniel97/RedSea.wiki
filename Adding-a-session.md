@@ -1,9 +1,6 @@
-Choose a session
-----------------
-
 Before you choose a session read the wiki page [Technical Info](https://github.com/Dniel97/RedSea/wiki/Technical-info#client-ids-provided-by-default) to see which sessions support which codecs/fomrats.
 
-### Mobile
+## Mobile
 
 Note: Currently, mobile login is broken due to a recent change server-side on Tidal's end to validate reCAPTCHA responses finally. As a workaround we use a desktop `oAuthAccessToken`, `oAuthRefreshToken` and the `apiToken`.
 
@@ -27,7 +24,7 @@ Do you want to enter your access_token, refresh_token and client_id [y/N]?
 You enter `y` and now you enter the `oAuthAccessToken`, `oRefreshToken` and `apiToken` in the following order and without the `"`. After you entered the required values you can give it a name like `mobile` or anything you like. If these values are all correct you'll get a working mobile (with desktop tokens) session.
 
 
-### TV
+## TV
 
 ```
 python redsea.py auth add
@@ -38,7 +35,7 @@ Go to https://link.tidal.com/XXXXX and log in or sign up to TIDAL.
 ```
 Open you preferred web browser and open https://link.tidal.com/XXXXX and simply login using your Tidal account or just open [https://link.tidal.com/](https://link.tidal.com/) login using you Tidal account and enter the 5 digit code you got from RedSea.
 
-### Desktop
+## Desktop
 
 ```
 python redsea.py auth add

@@ -81,3 +81,29 @@ cd [the folder you downloaded RedSea in]
 cd RedSea
 pip install -r requirements.txt
 ```
+
+Updating RedSea
+---------------
+
+### Mandatory
+If you used the (Recommended installation way)[https://github.com/Dniel97/RedSea/wiki/Installation-Guide#recommended] you can easily update your existing installation (all your created sessions will still be intact, so you don't need to create new ones):
+
+```
+cd [the folder you downloaded RedSea in]
+cd RedSea
+git pull
+pip install -r requirements.txt
+```
+
+### Optional
+
+Sometimes it happens that the `settings.py` file change, if you haven't modified it at all, you can simply:
+```
+cd [the folder you downloaded RedSea in]
+cd RedSea
+rm config/settimgs.py
+mv config/settings.example.py config/settings.py
+```
+which will delete your old `settings.py` and rename the new downloaded example file to `settings.py`.
+But if you modified `settings.py` you need to make the same changes in the new downlaoded `settings.example.py`.
+

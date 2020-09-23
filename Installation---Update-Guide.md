@@ -67,7 +67,7 @@ pip3 install -r requirements.txt
 ```
 
 #### Windows:
-1. Download [ffmpeg](https://ffmpeg.zeranoe.com/builds/)
+1. Download [ffmpeg](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-full.zip)
 2. Unpack the zip folder `ffmpeg-XXXXX-win64-static.zip` inside `C:\Program Files\ffmpeg\`
 3. Go to `Control Panel > System and Security > System > Advanced system settings > Environment Variables ...`
 4. In the Environment Variables window, click the `Path` row under the `Variable` column, then click `Edit..`

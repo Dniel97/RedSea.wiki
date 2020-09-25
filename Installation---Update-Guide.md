@@ -18,12 +18,23 @@ pkg install git
 #### MacOS
 Already installed in Mavericks 10.9 and above
 
-#### After installing Git:
+### After installing Git:
 Open the CMD/Terminal:
 ```
 cd [any folder you want RedSea downloaded]
 git clone https://github.com/Dniel97/RedSea.git
 cd RedSea
+```
+
+#### Windows
+
+```
+ren config\settings.example.py settings.py
+```
+
+#### Linux/MacOS/Termux
+
+```
 mv config/settings.example.py config/settings.py
 ```
 
@@ -101,9 +112,8 @@ Sometimes it happens that the `settings.py` file change, if you haven't modified
 ```
 cd [the folder you downloaded RedSea in]
 cd RedSea
-rm config/settimgs.py
+rm config/settings.py
 mv config/settings.example.py config/settings.py
 ```
 which will delete your old `settings.py` and rename the new downloaded example file to `settings.py`.
 But if you modified `settings.py` you need to make the same changes in the new downlaoded `settings.example.py`.
-

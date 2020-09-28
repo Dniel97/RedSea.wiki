@@ -51,7 +51,7 @@ Installing RedSea
 #### Linux:
 ```
 sudo apt update
-sudo apt install python3 ffmpeg nodejs nom
+sudo apt install python3 ffmpeg nodejs npm
 cd [the folder you downloaded RedSea in]
 cd RedSea
 pip install -r requirements.txt

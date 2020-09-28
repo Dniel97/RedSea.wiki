@@ -95,6 +95,7 @@ Open the CMD:
 ```
 cd [the folder you downloaded RedSea in]
 cd RedSea
+npm install --prefix captcha/
 pip install -r requirements.txt
 ```
 

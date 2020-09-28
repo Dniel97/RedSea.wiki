@@ -45,19 +45,22 @@ Click on the green button and click on `Download zip` or you can always use this
 After downloading RedSea, rename the file `config/settings.example.py` to `config/settings.py`, now you can set all your preferences inside `settings.py`.
 
 
-Install RedSea
+Installing RedSea
 --------------
 
 #### Linux:
 ```
 sudo apt update
-sudo apt install python3 ffmpeg
+sudo apt install python3 ffmpeg nodejs nom
 cd [the folder you downloaded RedSea in]
 cd RedSea
 pip install -r requirements.txt
 ```
 
 #### Termux:
+
+**Note:** You CAN install NodeJS and NPM with Termux but it won't work with the Electron captcha app!
+
 ```
 apt update
 pkg update
@@ -72,6 +75,7 @@ If you haven't already installed Homebew: Run `/bin/bash -c "$(curl -fsSL https:
 ```
 brew install python 
 brew install ffmpeg
+brew install node
 cd [the folder you downloaded RedSea in]
 cd RedSea
 pip3 install -r requirements.txt
@@ -84,6 +88,7 @@ pip3 install -r requirements.txt
 4. In the Environment Variables window, click the `Path` row under the `Variable` column, then click `Edit..`
 5. Click on `New` inside the `Edit environment variable` window and paste `C:\Program Files\ffmpeg\bin\`
 6. Now install a stable Python 3.8 release from [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/) and remember to install the right x64 or x86 according to your PC. Make sure to check the box `Add Python 3.8 to the PATH`!
+7. Download the [NodeJS Installer](https://nodejs.org/en/download/) and follow the onscreen installation instructions
 
 Open the CMD:
 

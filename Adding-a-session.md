@@ -2,7 +2,24 @@ Before you choose a session read the wiki page [Technical Info](https://github.c
 
 ## Mobile
 
-Note: Currently, mobile login is broken due to a recent change server-side on Tidal's end to validate reCAPTCHA responses finally. As a workaround we use a desktop `oAuthAccessToken`, `oAuthRefreshToken` and the `apiToken`.
+Note: After the new commit [71d27663dd](https://github.com/Dniel97/RedSea/commit/71d27663dd9d91eef7704c89245839f2d36b8d54) the mobile login is functional again (Doesn't work on Termux)! If you want, you can still use a desktop `oAuthAccessToken`, `oAuthRefreshToken` and the `apiToken` for the login, see [Token method](https://github.com/Dniel97/RedSea/wiki/Adding-a-session#token-method).
+
+### New Method
+
+Create a new session with the command:
+
+```
+python redsea.py auth add
+```
+
+Choose the method `m` to add a mobile session, after that you are prompted with:
+```
+Do you want to enter your access_token, refresh_token and client_id [y/N]?
+``` 
+After enter `n` you need to enter your `Username: ` and `Password: ` after that you give it a name like `mobile` or anything you want to name it. Now is the critical part: `Opening reCAPTCHA check...` appears in the terminal and a windows opens where you have to wait until it closes automatically (DO NOT CLOSE IT MANUALLY!). Now you'll see a `reCAPTCHA v3 score:` from 0.0 to 1.0, you'll need at least a score of 0.5 or higher to be able to login. If your score is lower than 0.5 you need to try again later. After you received a score 0.5 or higher your session is added and you can start using it!
+
+
+### Token Method
 
 #### Get values from Windows:
 Open File-Explorer and go to `%AppData%\Roaming\TIDAL\logs\` or `C:\Users\[your username]\AppData\Roaming\TIDAL\logs\` and open the file `app.log` with any notepad (Notepad++ preferred). Scroll to the bottom of the file and then search for the `[info] - Session was changed` line. After this line you'll find `apiToken`, `oAuthAccessToken` and `oAuthRefreshToken`, copy these three values without the `"`.

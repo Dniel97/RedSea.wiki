@@ -6,12 +6,12 @@ Downloading RedSea
 Go to [https://git-scm.com/download/win](https://git-scm.com/download/win) and follow the instructions to install Git in the CMD.
 
 #### Linux:
-```
+```shell
 sudo apt install git-all
 ```
 
 #### Termux:
-```
+```shell
 pkg install git
 ```
 
@@ -20,7 +20,7 @@ Already installed in Mavericks 10.9 and above
 
 ### After installing Git:
 Open the CMD/Terminal:
-```
+```shell
 cd [any folder you want RedSea downloaded]
 git clone https://github.com/Dniel97/RedSea.git
 cd RedSea
@@ -28,13 +28,13 @@ cd RedSea
 
 #### Windows
 
-```
+```shell
 ren config\settings.example.py settings.py
 ```
 
 #### Linux/MacOS/Termux
 
-```
+```shell
 mv config/settings.example.py config/settings.py
 ```
 
@@ -49,7 +49,7 @@ Installing RedSea
 --------------
 
 #### Linux:
-```
+```shell
 sudo apt update
 sudo apt install python3 ffmpeg nodejs npm
 cd [the folder you downloaded RedSea in]
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 
 **Note:** You CAN install NodeJS and NPM with Termux but it won't work with the Electron captcha app!
 
-```
+```shell
 apt update
 pkg update
 pkg install python ffmpeg
@@ -72,7 +72,7 @@ pip install -r requirements.txt
 
 #### MacOS:
 If you haven't already installed Homebew: Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
-```
+```shell
 brew install python 
 brew install ffmpeg
 brew install node
@@ -92,7 +92,7 @@ pip3 install -r requirements.txt
 
 Open the CMD:
 
-```
+```shell
 cd [the folder you downloaded RedSea in]
 cd RedSea
 pip install -r requirements.txt
@@ -106,7 +106,7 @@ Updating RedSea
 ### Mandatory
 If you used the (Recommended installation way)[https://github.com/Dniel97/RedSea/wiki/Installation-Guide#recommended] you can easily update your existing installation (all your created sessions will still be intact, so you don't need to create new ones):
 
-```
+```shell
 cd [the folder you downloaded RedSea in]
 cd RedSea
 git pull
@@ -116,7 +116,7 @@ pip install -r requirements.txt
 ### Optional
 
 Sometimes it happens that the `settings.py` file change, if you haven't modified it at all, you can simply:
-```
+```shell
 cd [the folder you downloaded RedSea in]
 cd RedSea
 rm config/settings.py

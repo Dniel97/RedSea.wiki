@@ -90,7 +90,7 @@ pip3 install -r requirements.txt
 6. Now install a stable Python 3.8 release from [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/) and remember to install the right x64 or x86 according to your PC. Make sure to check the box `Add Python 3.8 to the PATH`!
 7. Download the [NodeJS Installer](https://nodejs.org/en/download/) and follow the onscreen installation instructions
 
-Open the CMD:
+#### Open the CMD (Windows/Mac/Linux/Termux):
 
 ```shell
 cd [the folder you downloaded RedSea in]

@@ -104,7 +104,7 @@ Updating RedSea
 ---------------
 
 ### Mandatory
-If you used the (Recommended installation way)[https://github.com/Dniel97/RedSea/wiki/Installation-Guide#recommended] you can easily update your existing installation (all your created sessions will still be intact, so you don't need to create new ones):
+If you used the [Recommended installation way](https://github.com/Dniel97/RedSea/wiki/Installation-Guide#recommended) you can easily update your existing installation (all your created sessions will still be intact, so you don't need to create new ones):
 
 ```shell
 cd [the folder you downloaded RedSea in]

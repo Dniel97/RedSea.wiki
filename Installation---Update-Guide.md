@@ -113,6 +113,14 @@ git pull
 pip install -r requirements.txt
 ```
 
+### Important
+
+After removing the fork from the fork network and rewriting the GIT history you need to perform a hard reset in order to use the above commands again:
+
+```shell
+git reset --hard origin/master
+``` 
+
 ### Optional
 
 Sometimes it happens that the `settings.py` file change, if you haven't modified it at all, you can simply:

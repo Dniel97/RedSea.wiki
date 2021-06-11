@@ -1,5 +1,5 @@
-Downloading RedSea
-------------------
+1 - Downloading RedSea
+----------------------
 ### Recommended:
 
 #### Windows:
@@ -45,19 +45,19 @@ Click on the green button and click on `Download zip` or you can always use this
 After downloading RedSea, rename the file `config/settings.example.py` to `config/settings.py`, now you can set all your preferences inside `settings.py`.
 
 
-Installing RedSea
---------------
+2 - Installing RedSea
+---------------------
 
-#### Linux:
+### Linux:
 ```shell
 sudo apt update
-sudo apt install python3 ffmpeg nodejs npm
+sudo apt install python3 ffmpeg
 cd [the folder you downloaded RedSea in]
 cd RedSea
 pip install -r requirements.txt
 ```
 
-#### Termux:
+### Termux:
 
 **Note:** You CAN install NodeJS and NPM with Termux but it won't work with the Electron captcha app!
 
@@ -70,38 +70,34 @@ cd RedSea
 pip install -r requirements.txt
 ```
 
-#### MacOS:
+### macOS:
 If you haven't already installed Homebew: Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
 ```shell
 brew install python 
 brew install ffmpeg
-brew install node
 cd [the folder you downloaded RedSea in]
 cd RedSea
 pip3 install -r requirements.txt
 ```
 
-#### Windows:
-1. Download [ffmpeg](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-full.zip)
-2. Unpack the zip folder `ffmpeg-XXXXX-win64-static.zip` inside `C:\Program Files\ffmpeg\`
+### Windows:
+1. Download [ffmpeg](https://ffmpeg.org/download.html#build-windows)
+2. Unpack the zip folder `fmpeg-nX.X-XX-XXXXXXXX-win64-gpl-X.X.zip` inside `C:\Program Files\ffmpeg\`
 3. Go to `Control Panel > System and Security > System > Advanced system settings > Environment Variables ...`
 4. In the Environment Variables window, click the `Path` row under the `Variable` column, then click `Edit..`
 5. Click on `New` inside the `Edit environment variable` window and paste `C:\Program Files\ffmpeg\bin\`
-6. Now install a stable Python 3.8 release from [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/) and remember to install the right x64 or x86 according to your PC. Make sure to check the box `Add Python 3.8 to the PATH`!
-7. Download the [NodeJS Installer](https://nodejs.org/en/download/) and follow the onscreen installation instructions
+6. Now install a stable Python 3.6+release from [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/) and remember to install the right x64 or x86 according to your PC. Make sure to check the box `Add Python 3.6 to the PATH`!
 
-#### Open the CMD (Windows/Mac/Linux/Termux):
+Open the CMD:
 
 ```shell
 cd [the folder you downloaded RedSea in]
 cd RedSea
 pip install -r requirements.txt
-cd captcha
-npm install
 ```
 
-Updating RedSea
----------------
+3 - Updating RedSea
+-------------------
 
 ### Mandatory
 If you used the [Recommended installation way](https://github.com/Dniel97/RedSea/wiki/Installation-Guide#recommended) you can easily update your existing installation (all your created sessions will still be intact, so you don't need to create new ones):

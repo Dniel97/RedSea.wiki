@@ -30,7 +30,8 @@ Open you preferred web browser and open https://link.tidal.com/XXXXX and simply 
 
 ## Desktop
 
-```shell
-python redsea.py auth add
-```
-Choose the method `d` to add a desktop session and enter your `Username: ` and `Password: ` after that you give it a name like `desktop` or anything you want to name it.
+Deprecated! Desktop login is not supported anymore
+
+## Web
+
+Deprecated: Web login is not supported anymore

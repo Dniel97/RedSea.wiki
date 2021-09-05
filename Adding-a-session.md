@@ -30,7 +30,15 @@ Open you preferred web browser and open https://link.tidal.com/XXXXX and simply 
 
 ## Desktop
 
-Deprecated! Desktop login is not supported anymore
+* Note: reCAPTCHA is currently not active anymore, so no need to solve the CAPTCHA!
+
+Create a new session with the command:
+
+```shell
+python redsea.py auth add
+```
+
+Choose the method `d` to add a desktop session, now you need to enter your `Username: ` and `Password: ` after that you give it a name like `desktop` or anything you want to name it. 
 
 ## Web
 

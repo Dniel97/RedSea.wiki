@@ -10,7 +10,7 @@ Create a new session with the command:
 python redsea.py auth add
 ```
 
-You need to enter your `Username: ` and `Password: ` after that you give it a name like `mobile` or anything you want to name it. 
+Choose the method `m` to add a mobile session, now you need to enter your `Username: ` and `Password: ` after that you give it a name like `mobile` or anything you want to name it. 
 
 
 ### Deprecated:

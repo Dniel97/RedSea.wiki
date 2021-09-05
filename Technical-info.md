@@ -53,7 +53,7 @@ Browser: FLAC, AAC
 * Desktop: Neither of the included ones support MQA! You must replace it with your own if you want MQA support! Default token can get FLACs only, whereas the optional one can get ALACs only (both are also able to get AAC)
 * Browser: Is completely unsupported for now, though why would you want it anyway?
 
-Note: Currently, Tidal now validate reCAPTCHA responses for the login, that's why you need to install npm and node to create a window to solve the reCAPTCHA box.
+Note: Currently, Tidal now uses a different CAPTCHA service: DataDome which only triggers reCAPTCHA v2 when its detection suspicious activity, such as VPN, multiple login tries and maybe even more. So mobile/desktop login works again, if you encounter a problem try again later or even tomorrow.
 
 Further Reading on supported devices and codecs:
 * https://support.tidal.com/hc/en-us/articles/360004255778-Dolby-Atmos-Music (full up to date list of supported Android TVs for EAC-3 JOC)
